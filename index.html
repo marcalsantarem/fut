@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futebol RPG — Protótipo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">⚽ Futebol RPG</div>
+    <div id="hud"></div>
+  </header>
+  <nav id="tabs">
+    <button data-tab="clube" class="active">Escalação</button>
+    <button data-tab="elenco">Elenco</button>
+    <button data-tab="loja">Loja</button>
+    <button data-tab="liga">Liga</button>
+    <button data-tab="ajuda">Como jogar</button>
+  </nav>
+  <main id="view"></main>
+  <div id="modal" class="modal hidden"><div class="modal-box" id="modalBox"></div></div>
+  <script src="game.js"></script>
+</body>
+</html>
